@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Introduction_to_CardioDataSets • CardioDataSets</title>
+<title>CardioDataSets: A Comprehensive Collection of Cardiovascular and Heart Disease Datasets • CardioDataSets</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
@@ -15,7 +15,7 @@
 <link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet">
 <script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Introduction_to_CardioDataSets">
+<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="CardioDataSets: A Comprehensive Collection of Cardiovascular and Heart Disease Datasets">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -25,7 +25,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">CardioDataSets</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -38,9 +38,10 @@
 <li class="active nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="../articles/Introduction_to_CardioDataSets.html">Introduction_to_CardioDataSets</a></li>
+<li><a class="dropdown-item" href="../articles/Introduction_to_CardioDataSets.html">CardioDataSets: A Comprehensive Collection of Cardiovascular and Heart Disease Datasets</a></li>
   </ul>
 </li>
+<li class="nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul>
 <ul class="navbar-nav">
 <li class="nav-item"><form class="form-inline" role="search">
@@ -59,7 +60,7 @@
 
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
-      <img src="../logo.png" class="logo" alt=""><h1>Introduction_to_CardioDataSets</h1>
+      <img src="../logo.png" class="logo" alt=""><h1>CardioDataSets: A Comprehensive Collection of Cardiovascular and Heart Disease Datasets</h1>
             
       
       <small class="dont-index">Source: <a href="https://github.com/lightbluetitan/cardiodatasets/blob/HEAD/vignettes/Introduction_to_CardioDataSets.Rmd" class="external-link"><code>vignettes/Introduction_to_CardioDataSets.Rmd</code></a></small>
@@ -97,6 +98,29 @@ various populations and contexts.</p>
 cardiovascular risk, treatment efficacy, and disease progression across
 various patient cohorts and clinical contexts.</p>
 <div class="section level3">
+<h3 id="all-datasets-within-cardiodatasets">All datasets within CardioDataSets<a class="anchor" aria-label="anchor" href="#all-datasets-within-cardiodatasets"></a>
+</h3>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span></span>
+<span></span>
+<span><span class="fu"><a href="../reference/view_datasets_CardioDataSets.html">view_datasets_CardioDataSets</a></span><span class="op">(</span><span class="op">)</span></span>
+<span><span class="co">#&gt;  [1] "acs_patients_df"            "age_heartrate_df"          </span></span>
+<span><span class="co">#&gt;  [3] "ami_occurrences_tbl_df"     "aortaDiss_tbl_df"          </span></span>
+<span><span class="co">#&gt;  [5] "betablockers_matrix"        "cad_anticoagulants_df"     </span></span>
+<span><span class="co">#&gt;  [7] "cardiac_failure_df"         "cardiac_gwas_df"           </span></span>
+<span><span class="co">#&gt;  [9] "cardioRiskFactors_df"       "cardio_diabetes_tbl_df"    </span></span>
+<span><span class="co">#&gt; [11] "cardiovascular_list"        "coronary_death_df"         </span></span>
+<span><span class="co">#&gt; [13] "cpr_survival_tbl_df"        "cv_mortality_ts"           </span></span>
+<span><span class="co">#&gt; [15] "emotion_heartrate_df"       "heartTransplantTime_tbl_df"</span></span>
+<span><span class="co">#&gt; [17] "heart_transplant_df"        "heartdisease_tbl_df"       </span></span>
+<span><span class="co">#&gt; [19] "heartdiseaserisk_tbl_df"    "heartfailure_df"           </span></span>
+<span><span class="co">#&gt; [21] "hfPrevention_mtc_network"   "mriCardioVars_tbl_df"      </span></span>
+<span><span class="co">#&gt; [23] "muscatine_coronary_risk_df" "myocardialinfarction_df"   </span></span>
+<span><span class="co">#&gt; [25] "patient_CAV_df"             "radial_ivus_df"            </span></span>
+<span><span class="co">#&gt; [27] "scottish_CVD_df"            "statinMIrisk_df"           </span></span>
+<span><span class="co">#&gt; [29] "sulphinpyrazone_tbl_df"     "usMortality_df"</span></span></code></pre></div>
+</div>
+<div class="section level3">
 <h3 id="dataset-suffixes">Dataset Suffixes<a class="anchor" aria-label="anchor" href="#dataset-suffixes"></a>
 </h3>
 <p>Each dataset in the <code>CardioDataSets</code> package uses a suffix
@@ -124,7 +148,7 @@ anger affects heart rate.</p>
 <div class="section level4">
 <h4 id="distribution-of-age-in-heart-disease-patients">Distribution of Age in Heart Disease Patients<a class="anchor" aria-label="anchor" href="#distribution-of-age-in-heart-disease-patients"></a>
 </h4>
-<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span></span>
 <span><span class="co"># Age density plot by heart disease status and sex</span></span>
 <span></span>
@@ -145,7 +169,7 @@ anger affects heart rate.</p>
 <h4 id="systolic-blood-pressure-sys-vs-ldl-cholesterol-ldl-colored-by-smoking-status-smok">Systolic Blood Pressure (sys) vs LDL Cholesterol (ldl), colored by
 Smoking status (smok)<a class="anchor" aria-label="anchor" href="#systolic-blood-pressure-sys-vs-ldl-cholesterol-ldl-colored-by-smoking-status-smok"></a>
 </h4>
-<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span></span>
 <span><span class="co"># Cardio risk factors: Blood pressure - cholesterol</span></span>
 <span></span>
@@ -163,7 +187,7 @@ Smoking status (smok)<a class="anchor" aria-label="anchor" href="#systolic-blood
 <div class="section level4">
 <h4 id="heart-rate-change-from-baseline-to-anger-state">Heart Rate Change from Baseline to Anger State<a class="anchor" aria-label="anchor" href="#heart-rate-change-from-baseline-to-anger-state"></a>
 </h4>
-<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span></span>
 <span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/ggplot.html" class="external-link">ggplot</a></span><span class="op">(</span><span class="va">emotion_heartrate_df</span>, <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>x <span class="op">=</span> <span class="va">HR_baseline</span>, y <span class="op">=</span> <span class="va">HR_anger</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_point.html" class="external-link">geom_point</a></span><span class="op">(</span>size <span class="op">=</span> <span class="fl">3</span>, alpha <span class="op">=</span> <span class="fl">0.7</span>, color <span class="op">=</span> <span class="st">"#E41A1C"</span><span class="op">)</span> <span class="op">+</span>  <span class="co"># Red points</span></span>
@@ -202,7 +226,7 @@ the reference manual and help files included with the package.
 </div>
 
 <div class="pkgdown-footer-right">
-  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.1.2.</p>
+  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.1.3.</p>
 </div>
 
     </footer>
